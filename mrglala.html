@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة CSS جميلة</title>
+    <style>
+        /* ===== خلفية الصفحة ===== */
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ===== الرأس ===== */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* ===== العناوين ===== */
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        /* ===== الفقرة ===== */
+        p {
+            font-size: 18px;
+            text-align: center;
+            color: #333;
+        }
+
+        /* ===== قائمة التنقل ===== */
+        nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4CAF50;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #357a38;
+        }
+
+        /* ===== Card ===== */
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* ===== الزر ===== */
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #357a38;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>أهلاً بك في موقعي</h1>
+    </header>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">من نحن</a>
+        <a href="#">اتصل بنا</a>
+    </nav>
+
+    <p>هذه الصفحة عبارة عن مثال على استخدام HTML و CSS معًا لإنشاء تصميم جميل وبسيط.</p>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="صورة مثال">
+        <h2>عنوان الكارد</h2>
+        <p>هذا نص قصير يشرح محتوى الكارد ويعرض مثال عملي على CSS.</p>
+        <button>اضغط هنا</button>
+    </div>
+
+    <footer>
+        © 2025 جميع الحقوق محفوظة
+    </footer>
+
+</body>
+</html>
